@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this paper or the program, please cite them as below."
+title: "Geometric modular flow for regions with a curved edge: a criterion for free fields"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-25
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-modular-flow-criterion"
+references:
+  - type: article
+    title: "Generalized entropy for general subregions in quantum gravity"
+    authors:
+      - family-names: Jensen
+        given-names: Kristan
+      - family-names: Sorce
+        given-names: Jonathan
+      - family-names: Speranza
+        given-names: Antony J.
+    year: 2023
+    url: "https://arxiv.org/abs/2306.01837"
+  - type: article
+    title: "Analyticity and the Unruh effect: a study of local modular flow"
+    authors:
+      - family-names: Sorce
+        given-names: Jonathan
+    year: 2024
+    url: "https://arxiv.org/abs/2403.18937"
